@@ -1,0 +1,30 @@
+# Requerimientos para el Sistema de Gestión de Matrículas
+# Django - Framework web principal
+Django==5.2.5
+
+# Pillow - Para manejo de imágenes (necesario para ImageField del logo del colegio)
+Pillow==10.0.0
+
+# Dependencias adicionales recomendadas para desarrollo
+# Herramientas de desarrollo y testing
+pytest-django==4.8.0
+pytest==7.4.0
+
+# Para manejo de archivos estáticos en producción
+whitenoise==6.5.0
+
+# Para variables de entorno (opcional pero recomendado)
+python-decouple==3.8
+
+# Para formateo de código (opcional)
+black==23.7.0
+
+# Para validación de código (opcional)
+flake8==6.0.0
+
+# Base de datos (SQLite ya incluida en Python)
+# Si planeas usar PostgreSQL en el futuro:
+# psycopg2==2.9.7
+
+# Si planeas usar MySQL en el futuro:
+# mysqlclient==2.2.0
